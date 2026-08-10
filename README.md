@@ -1,19 +1,4 @@
 # ConnectSpheree
-An intelligent social network backend built entirely in C++ using only handbuilt data structures, with zero STL containers.
-Overview:
-ConnectSphere simulates a social network engine where users are graph nodes, friendships are edges, and posts/comments live in custom-built linked structures. Every core data structure such as arrays,linked lists, stacks, queues, hash tables, BSTs, heaps  is implemented from scratch.
-Features:
-1.Friend network via graph (BFS/DFS traversal)
-2.Degrees of separation (shortest path between users)
-3.Friend recommendations (distance-2 nodes ranked by mutual friends)
-4.Trending posts feed (max-heap by engagement score)
-5.Least-active user detection (min-heap)
-6.User leaderboard by influence score (Quick Sort)
-7.Post feed sorted by timestamp (Merge Sort)
-8.Username lookup & duplicate detection (hash table)
-9.Sorted user listing via BST in-order traversal
-10.Threaded comment replies (per-comment BST)
-Team:
-Efat Ara Belly-2307004
-Nawshin Tabassum Jarin-2307031
-Eva Podder-2307032
+An intelligent social network backend built entirely in C++ using only handbuilt data structures, with zero STL containers. ConnectSphere simulates a social network engine where users are graph nodes, friendships are edges, and posts and comments live in custom-built linked structures. Every core data structure such as arrays, linked lists, stacks, queues, hash tables, BSTs, and heaps is implemented from scratch.
+The project supports a friend network navigated through graph BFS and DFS traversal, degrees of separation between users via shortest path, and friend recommendations based on distance 2 nodes ranked by mutual friends. A trending posts feed is powered by a maxheap ordered by engagement score, while least-active users are detected using a minheap. The user leaderboard is sorted by influence score using Quick Sort, and the post feed is ordered by timestamp using Merge Sort. Username lookup and duplicate detection run on a hash table with separate chaining, sorted user listing is produced through BST in-order traversal, and comment replies are threaded using a per comment BST.
+This project was developed by Efat Ara Belly (2307004), Nawshin Tabassum Jarin (2307031) and Eva Podder (2307032).
