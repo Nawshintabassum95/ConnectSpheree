@@ -5,7 +5,7 @@
 
 // SORTING ALGORITHMS (manual)
 
-// ---- MERGE SORT ----
+//MERGE SORT
 // Used for: sorting Posts by timestamp (stable, O(n log n), good for
 // large feeds where stability and predictable performance matter).
 template <typename T, typename Compare>
